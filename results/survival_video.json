@@ -1,0 +1,131 @@
+{
+ "creatives": 20,
+ "steps": {
+  "untouched": {
+   "about": "Sent as a file, unchanged",
+   "files": 20,
+   "label": 20,
+   "metadata": 20,
+   "fingerprint": 20,
+   "label_percent": 100.0,
+   "metadata_percent": 100.0,
+   "fingerprint_percent": 100.0,
+   "fingerprint_interval": [
+    83.89,
+    100.0
+   ],
+   "wrong_match": 0,
+   "label_lost_because": {}
+  },
+  "metadata_strip": {
+   "about": "Metadata stripped, picture copied",
+   "files": 20,
+   "label": 20,
+   "metadata": 0,
+   "fingerprint": 20,
+   "label_percent": 100.0,
+   "metadata_percent": 0.0,
+   "fingerprint_percent": 100.0,
+   "fingerprint_interval": [
+    83.89,
+    100.0
+   ],
+   "wrong_match": 0,
+   "label_lost_because": {}
+  },
+  "reencode_23": {
+   "about": "H.264 re-encode, CRF 23",
+   "files": 20,
+   "label": 20,
+   "metadata": 0,
+   "fingerprint": 20,
+   "label_percent": 100.0,
+   "metadata_percent": 0.0,
+   "fingerprint_percent": 100.0,
+   "fingerprint_interval": [
+    83.89,
+    100.0
+   ],
+   "wrong_match": 0,
+   "label_lost_because": {}
+  },
+  "reencode_32": {
+   "about": "H.264 re-encode, CRF 32",
+   "files": 20,
+   "label": 20,
+   "metadata": 0,
+   "fingerprint": 20,
+   "label_percent": 100.0,
+   "metadata_percent": 0.0,
+   "fingerprint_percent": 100.0,
+   "fingerprint_interval": [
+    83.89,
+    100.0
+   ],
+   "wrong_match": 0,
+   "label_lost_because": {}
+  },
+  "resize_half": {
+   "about": "Resized to half",
+   "files": 20,
+   "label": 0,
+   "metadata": 0,
+   "fingerprint": 20,
+   "label_percent": 0.0,
+   "metadata_percent": 0.0,
+   "fingerprint_percent": 100.0,
+   "fingerprint_interval": [
+    83.89,
+    100.0
+   ],
+   "wrong_match": 0,
+   "label_lost_because": {
+    "too small": 20
+   }
+  },
+  "crop_80": {
+   "about": "Centre crop, 80% of each side",
+   "files": 20,
+   "label": 19,
+   "metadata": 0,
+   "fingerprint": 20,
+   "label_percent": 95.0,
+   "metadata_percent": 0.0,
+   "fingerprint_percent": 100.0,
+   "fingerprint_interval": [
+    83.89,
+    100.0
+   ],
+   "wrong_match": 0,
+   "label_lost_because": {
+    "cut off": 1
+   }
+  },
+  "messenger": {
+   "about": "Messenger (long side 848 px, CRF 30)",
+   "files": 20,
+   "label": 20,
+   "metadata": 0,
+   "fingerprint": 20,
+   "label_percent": 100.0,
+   "metadata_percent": 0.0,
+   "fingerprint_percent": 100.0,
+   "fingerprint_interval": [
+    83.89,
+    100.0
+   ],
+   "wrong_match": 0,
+   "label_lost_because": {}
+  }
+ },
+ "after_any_export": {
+  "label_percent": 82.5,
+  "metadata_percent": 0.0,
+  "fingerprint_percent": 100.0,
+  "files": 120
+ },
+ "label_area_percent": {
+  "median": 5.76,
+  "largest": 8.13
+ }
+}

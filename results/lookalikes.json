@@ -1,0 +1,77 @@
+{
+ "records": 200,
+ "lookalike": {
+  "images": 1000,
+  "wrong_matches": 2,
+  "percent": 0.2,
+  "interval": [
+   0.05,
+   0.73
+  ]
+ },
+ "unrelated": {
+  "images": 1000,
+  "wrong_matches": 3,
+  "percent": 0.3,
+  "interval": [
+   0.1,
+   0.88
+  ]
+ },
+ "all": {
+  "images": 2000,
+  "wrong_matches": 5,
+  "percent": 0.25,
+  "interval": [
+   0.11,
+   0.58
+  ]
+ },
+ "wrong_matches": [
+  {
+   "image": 31,
+   "kind": "unrelated",
+   "size": [
+    540,
+    540
+   ],
+   "score": 0.756
+  },
+  {
+   "image": 721,
+   "kind": "unrelated",
+   "size": [
+    728,
+    90
+   ],
+   "score": 0.778
+  },
+  {
+   "image": 1010,
+   "kind": "lookalike",
+   "size": [
+    728,
+    90
+   ],
+   "score": 0.712
+  },
+  {
+   "image": 1368,
+   "kind": "lookalike",
+   "size": [
+    540,
+    540
+   ],
+   "score": 0.769
+  },
+  {
+   "image": 1847,
+   "kind": "unrelated",
+   "size": [
+    320,
+    50
+   ],
+   "score": 0.855
+  }
+ ]
+}
