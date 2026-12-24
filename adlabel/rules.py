@@ -95,6 +95,7 @@ def _hold(result):
     return "person", f"The video lasts {result['duration']:.1f} seconds, less than 4 seconds a line."
 
 
+LEFT_TO_A_PERSON = "A person must decide."
 CHECKS = {
     "label_readable": _label,
     "label_size": lambda r: _sized(r, "size_ok", "Every line is tall enough.", "The lettering is too small."),
@@ -106,7 +107,7 @@ CHECKS = {
     "wording": _wording,
     "label_continuous": _continuous,
     "label_hold": _hold,
-    "person": lambda r: ("person", "A person must decide."),
+    "person": lambda r: ("person", LEFT_TO_A_PERSON),
 }
 
 

@@ -37,7 +37,8 @@ def pool_map(function, jobs, chunk=1):
 
 def save(name, data):
     RESULTS.mkdir(exist_ok=True)
-    (RESULTS / f"{name}.json").write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    text = json.dumps(data, indent=1, ensure_ascii=False) + "\n"
+    (RESULTS / f"{name}.json").write_text(text, encoding="utf-8", newline="\n")
 
 
 def load(name):

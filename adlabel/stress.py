@@ -78,7 +78,7 @@ def _limit(image, longest):
 
 def still_video(data):
     """Turn a still into a short H.264 clip and take a frame, as happens in a video edit."""
-    clip = media.make_video([media.decode(data)] * 5, 25, 28)
+    clip = media.make_video([media.decode(data)] * 3, 25, 28)
     return media.encode(media.frames(clip, 3)[1][1], "image/png")
 
 

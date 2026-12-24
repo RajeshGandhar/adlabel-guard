@@ -1,0 +1,89 @@
+{
+ "summary": {
+  "leaks": 0,
+  "controls": {
+   "python_upload_seen": true,
+   "c2pa_default_fetch_seen": true
+  },
+  "passed": true,
+  "steps_exercised": 27
+ },
+ "work": {
+  "mode": "work",
+  "canary_requests": [],
+  "outside_connections": [],
+  "python_network_calls": [],
+  "did": [
+   "check",
+   "crop_70_corner",
+   "crop_80",
+   "crop_edges",
+   "fix",
+   "hostile file",
+   "jpeg_40",
+   "jpeg_70",
+   "jpeg_90",
+   "messenger",
+   "messenger_low",
+   "metadata_strip",
+   "placement_cover",
+   "placement_fit",
+   "report",
+   "resize_half",
+   "screenshot",
+   "sign",
+   "untouched",
+   "video",
+   "video_frame",
+   "web /",
+   "web /check",
+   "web /fix",
+   "web /report",
+   "webp_50",
+   "webp_80"
+  ]
+ },
+ "leak_python": {
+  "mode": "leak_python",
+  "canary_requests": [
+   [
+    "POST",
+    "/upload"
+   ]
+  ],
+  "outside_connections": [
+   "127.0.0.1:CANARY"
+  ],
+  "python_network_calls": [
+   [
+    "socket.getaddrinfo",
+    [
+     "127.0.0.1",
+     "CANARY"
+    ]
+   ],
+   [
+    "socket.connect",
+    [
+     "127.0.0.1",
+     "CANARY"
+    ]
+   ]
+  ],
+  "did": []
+ },
+ "leak_c2pa": {
+  "mode": "leak_c2pa",
+  "canary_requests": [
+   [
+    "GET",
+    "/manifest-CANARY.c2pa"
+   ]
+  ],
+  "outside_connections": [
+   "127.0.0.1:CANARY"
+  ],
+  "python_network_calls": [],
+  "did": []
+ }
+}

@@ -1,0 +1,2 @@
+{"version": "0.0.1", "configurations": [{"name": "adlabel", "runtimeExecutable": ".venv/Scripts/python.exe",
+ "runtimeArgs": ["-c", "from adlabel.web import serve; from adlabel.store import Store; serve(Store('work/web-store'), 8765, False)"], "port": 8765}]}

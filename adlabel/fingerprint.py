@@ -13,10 +13,11 @@ import cv2
 import numpy as np
 
 AREA = 170_000          # working size in pixels
-FEATURES = 420
+FEATURES = 420          # per record
+LOOK = 700              # per file being matched: many of these sit on the label, which records leave out
 THUMB_AREA = 80_000     # size of the stored comparison picture in pixels
 BLOCK = 14
-VOTERS = 160            # strongest features used to pick candidates
+VOTERS = 2              # every second feature votes for candidate records
 MIN_INLIERS = 7
 MIN_AGREE = 0.66        # tuned on development seeds only, see DECISIONS.md
 MIN_BLOCKS = 10
@@ -33,7 +34,7 @@ def _working(image):
     return grey, grey.shape[1] / w, grey.shape[0] / h
 
 
-def features(image, skip=None):
+def features(image, skip=None, limit=FEATURES):
     """Return (points in image pixels, descriptors). `skip` is a box to ignore."""
     grey, fx, fy = _working(image)
     mask = None
@@ -41,11 +42,11 @@ def features(image, skip=None):
         mask = np.full(grey.shape, 255, np.uint8)
         x0, y0, x1, y1 = skip
         mask[max(0, int(y0 * fy) - 4):int(y1 * fy) + 5, max(0, int(x0 * fx) - 4):int(x1 * fx) + 5] = 0
-    sift = cv2.SIFT_create(nfeatures=FEATURES, contrastThreshold=0.008, edgeThreshold=14)
+    sift = cv2.SIFT_create(nfeatures=limit, contrastThreshold=0.008, edgeThreshold=14)
     points, desc = sift.detectAndCompute(grey, mask)
     if desc is None:
         return np.zeros((0, 2), np.float32), np.zeros((0, 128), np.float32)
-    order = np.argsort([-p.response for p in points], kind="stable")[:FEATURES]
+    order = np.argsort([-p.response for p in points], kind="stable")[:limit]
     points, desc = [points[i] for i in order], desc[order]
     xy = np.array([p.pt for p in points], np.float32) / (fx, fy)
     desc = np.sqrt(desc / (desc.sum(1, keepdims=True) + 1e-6))
@@ -109,21 +110,24 @@ class Index:
         self.desc /= np.linalg.norm(self.desc, axis=1, keepdims=True) + 1e-6
         self.owner = np.repeat(np.arange(len(self.items)), [len(fp["desc"]) for _, fp in self.items])
 
-    def match(self, image, candidates=4):
+    def match(self, image, candidates=6):
         """Return the best record for this picture, or None."""
-        xy, desc = features(image)
+        xy, desc = features(image, limit=LOOK)
         if len(desc) < MIN_INLIERS or not len(self.desc):
             return None
-        sims = desc[:VOTERS] @ self.desc.T
+        sims = desc[::VOTERS] @ self.desc.T
         votes = np.zeros(len(self.items))
+        # A letter from a common headline matches many records about equally well, a detail of
+        # the product matches one. So a vote counts by how clearly the best match beats the third.
         near = np.argpartition(sims, -min(3, sims.shape[1]), axis=1)[:, -3:]
-        for row, cols in enumerate(near):
-            for owner in {int(self.owner[c]) for c in cols if sims[row, c] > 0.82}:
-                votes[owner] += 1
+        close = np.sqrt(np.maximum(0, 2 - 2 * np.take_along_axis(sims, near, 1)))
+        best_at, third = close.argmin(1), close.max(1)
+        rows = np.arange(len(near))
+        np.add.at(votes, self.owner[near[rows, best_at]], 1 - close[rows, best_at] / (third + 1e-6))
         grey = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
         best = None
         for i in np.argsort(-votes)[:candidates]:
-            if votes[i] < 4:
+            if votes[i] <= 0:
                 break
             hit = self._verify(grey, xy, desc @ self.desc[self.owner == i].T, self.items[i][1])
             if hit and (best is None or hit["score"] > best["score"]):

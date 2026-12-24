@@ -49,7 +49,7 @@ requirement = "Synthetic content carries a prominent, easily noticed label"
 quote_kind = "verbatim"
 quote = "prominently labelled in a manner that ensures prominent visibility in the visual display that is easily noticeable and adequately perceivable"
 check = "label_readable"
-why = "The rule gives no size. The tool measures size, contrast and obstruction against the thresholds listed in this file; it cannot settle what a regulator would call prominent."
+why = "The rule gives no size. The tool measures size, contrast and obstruction against the thresholds in the rules file. It cannot settle what a regulator would call prominent."
 
 [[rule]]
 id = "IT-METADATA"

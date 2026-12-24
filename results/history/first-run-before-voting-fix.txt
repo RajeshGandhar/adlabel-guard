@@ -1,0 +1,22 @@
+Log of the first run on the published creatives, kept as evidence. It has the voting fault described in REPORT.md.
+The figures in README.md do not come from this file.
+
+untouched        label  100.0  metadata  100.0  fingerprint   72.5  {}
+metadata_strip   label  100.0  metadata    0.0  fingerprint   72.5  {}
+resize_half      label   54.5  metadata    0.0  fingerprint   74.5  {'too small': 91}
+placement_fit    label   54.5  metadata    0.0  fingerprint   67.0  {'too small': 82, 'covered, blurred or on a busy background, too small': 4, 'not found': 1, 'covered, blurred or on a busy background, low contrast, too small': 4}
+placement_cover  label   87.0  metadata    0.0  fingerprint   52.5  {'cut off, too small': 2, 'too small': 18, 'outside the frame': 4, 'covered, blurred or on a busy background, too small': 1, 'not found': 1}
+crop_edges       label  100.0  metadata    0.0  fingerprint   39.5  {}
+crop_80          label   90.5  metadata    0.0  fingerprint   27.0  {'not found': 5, 'cut off': 8, 'covered, blurred or on a busy background, low contrast': 5, 'covered, blurred or on a busy background, low contrast, too small': 1}
+crop_70_corner   label   24.5  metadata    0.0  fingerprint   73.0  {'cut off': 68, 'cut off, outside the frame': 31, 'outside the frame': 36, 'covered, blurred or on a busy background, low contrast, too small': 3, 'covered, blurred or on a busy background, low contrast': 5, 'covered, blurred or on a busy background, cut off, low contrast': 3, 'not found': 5}
+screenshot       label  100.0  metadata    0.0  fingerprint   70.0  {}
+jpeg_90          label  100.0  metadata    0.0  fingerprint   70.0  {}
+jpeg_70          label  100.0  metadata    0.0  fingerprint   69.0  {}
+jpeg_40          label  100.0  metadata    0.0  fingerprint   66.5  {}
+webp_80          label  100.0  metadata    0.0  fingerprint   66.5  {}
+webp_50          label  100.0  metadata    0.0  fingerprint   66.5  {}
+messenger        label  100.0  metadata    0.0  fingerprint   69.0  {}
+messenger_low    label   96.5  metadata    0.0  fingerprint   65.0  {'too small': 7}
+video_frame      label  100.0  metadata    0.0  fingerprint   66.5  {}
+{'label_percent': 87.97, 'metadata_percent': 0.0, 'fingerprint_percent': 63.44, 'files': 3200} {'median': 6.48, 'largest': 52.56}
+[survival] 783s
