@@ -67,9 +67,9 @@ def blocks():
         f"{why}: {count}" for why, count in sorted(step["label_lost_because"].items(), key=lambda x: -x[1])) + " |"
         for step in s["steps"].values() if step["label_lost_because"])
     return {
-        "headline": f"**After an ordinary export, {after['metadata_percent']:g}% of files still had valid metadata, "
-                    f"but {after['fingerprint_percent']:g}% could still be matched to their signed record.** "
-                    f"The visible label was still readable in {after['label_percent']:g}%. "
+        "headline": f"**After an export step, {after['fingerprint_percent']:g}% of files could still be matched to their "
+                    f"signed record.** Valid metadata was left in {after['metadata_percent']:g}% and a readable label "
+                    f"in {after['label_percent']:g}%. "
                     f"({after['files']:,} exported files: {s['creatives']} creatives, {len(s['steps']) - 1} steps.)",
         "checks": "\n".join([
             "| Check | Target | Measured |", "|---|---|---|",
@@ -86,7 +86,8 @@ def blocks():
         "label_lost": "| Step | Why the label failed (files) |\n|---|---|\n" + lost,
         "area": f"The label covers {area['median']:g}% of the creative in the median case and {area['largest']:g}% "
                 "in the worst one, a small banner.",
-        "intervals": f"95% intervals: unreadable labels caught {p['caught_interval'][0]:g} to "
+        "intervals": f"95% intervals: record found after the weakest step {w['fingerprint_interval'][0]:g} to "
+                     f"{w['fingerprint_interval'][1]:g}%, unreadable labels caught {p['caught_interval'][0]:g} to "
                      f"{p['caught_interval'][1]:g}%, false alarms {p['false_alarm_interval'][0]:g} to "
                      f"{p['false_alarm_interval'][1]:g}%, wrong matches {look['all']['interval'][0]:g} to "
                      f"{look['all']['interval'][1]:g}%, tampering refused "

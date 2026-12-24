@@ -7,13 +7,13 @@
     "files": 200,
     "label": 200,
     "metadata": 200,
-    "fingerprint": 145,
+    "fingerprint": 200,
     "label_percent": 100.0,
     "metadata_percent": 100.0,
-    "fingerprint_percent": 72.5,
+    "fingerprint_percent": 100.0,
     "fingerprint_interval": [
-     65.93,
-     78.22
+     98.12,
+     100
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -23,13 +23,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 145,
+    "fingerprint": 200,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 72.5,
+    "fingerprint_percent": 100.0,
     "fingerprint_interval": [
-     65.93,
-     78.22
+     98.12,
+     100
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -39,13 +39,13 @@
     "files": 200,
     "label": 109,
     "metadata": 0,
-    "fingerprint": 149,
+    "fingerprint": 194,
     "label_percent": 54.5,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 74.5,
+    "fingerprint_percent": 97.0,
     "fingerprint_interval": [
-     68.04,
-     80.04
+     93.61,
+     98.62
     ],
     "wrong_match": 0,
     "label_lost_because": {
@@ -55,42 +55,41 @@
    "placement_fit": {
     "about": "Fitted to another placement, with bars",
     "files": 200,
-    "label": 109,
+    "label": 112,
     "metadata": 0,
-    "fingerprint": 134,
-    "label_percent": 54.5,
+    "fingerprint": 197,
+    "label_percent": 56.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 67.0,
+    "fingerprint_percent": 98.5,
     "fingerprint_interval": [
-     60.22,
-     73.14
+     95.68,
+     99.49
     ],
     "wrong_match": 0,
     "label_lost_because": {
-     "too small": 82,
-     "covered, blurred or on a busy background, too small": 4,
+     "too small": 86,
      "not found": 1,
-     "covered, blurred or on a busy background, low contrast, too small": 4
+     "covered, blurred or on a busy background, too small": 1
     }
    },
    "placement_cover": {
     "about": "Cropped to fill another placement",
     "files": 200,
-    "label": 174,
+    "label": 173,
     "metadata": 0,
-    "fingerprint": 105,
-    "label_percent": 87.0,
+    "fingerprint": 192,
+    "label_percent": 86.5,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 52.5,
+    "fingerprint_percent": 96.0,
     "fingerprint_interval": [
-     45.6,
-     59.31
+     92.31,
+     97.96
     ],
     "wrong_match": 0,
     "label_lost_because": {
      "cut off, too small": 2,
      "too small": 18,
-     "outside the frame": 4,
+     "outside the frame": 5,
      "covered, blurred or on a busy background, too small": 1,
      "not found": 1
     }
@@ -100,13 +99,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 79,
+    "fingerprint": 199,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 39.5,
+    "fingerprint_percent": 99.5,
     "fingerprint_interval": [
-     32.98,
-     46.41
+     97.22,
+     99.91
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -114,46 +113,40 @@
    "crop_80": {
     "about": "Centre crop, 80% of each side",
     "files": 200,
-    "label": 181,
+    "label": 180,
     "metadata": 0,
-    "fingerprint": 54,
-    "label_percent": 90.5,
+    "fingerprint": 198,
+    "label_percent": 90.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 27.0,
+    "fingerprint_percent": 99.0,
     "fingerprint_interval": [
-     21.32,
-     33.54
+     96.43,
+     99.73
     ],
     "wrong_match": 0,
     "label_lost_because": {
-     "not found": 5,
-     "cut off": 8,
-     "covered, blurred or on a busy background, low contrast": 5,
-     "covered, blurred or on a busy background, low contrast, too small": 1
+     "cut off": 20
     }
    },
    "crop_70_corner": {
     "about": "Top-left crop, 70% of each side",
     "files": 200,
-    "label": 49,
+    "label": 39,
     "metadata": 0,
-    "fingerprint": 146,
-    "label_percent": 24.5,
+    "fingerprint": 194,
+    "label_percent": 19.5,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 73.0,
+    "fingerprint_percent": 97.0,
     "fingerprint_interval": [
-     66.46,
-     78.68
+     93.61,
+     98.62
     ],
     "wrong_match": 0,
     "label_lost_because": {
-     "cut off": 68,
+     "cut off": 91,
      "cut off, outside the frame": 31,
      "outside the frame": 36,
-     "covered, blurred or on a busy background, low contrast, too small": 3,
-     "covered, blurred or on a busy background, low contrast": 5,
-     "covered, blurred or on a busy background, cut off, low contrast": 3,
-     "not found": 5
+     "covered, blurred or on a busy background, cut off, low contrast": 3
     }
    },
    "screenshot": {
@@ -161,13 +154,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 140,
+    "fingerprint": 198,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 70.0,
+    "fingerprint_percent": 99.0,
     "fingerprint_interval": [
-     63.32,
-     75.93
+     96.43,
+     99.73
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -177,13 +170,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 140,
+    "fingerprint": 200,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 70.0,
+    "fingerprint_percent": 100.0,
     "fingerprint_interval": [
-     63.32,
-     75.93
+     98.12,
+     100
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -193,13 +186,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 138,
+    "fingerprint": 200,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 69.0,
+    "fingerprint_percent": 100.0,
     "fingerprint_interval": [
-     62.28,
-     75.0
+     98.12,
+     100
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -209,13 +202,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 133,
+    "fingerprint": 199,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 66.5,
+    "fingerprint_percent": 99.5,
     "fingerprint_interval": [
-     59.7,
-     72.68
+     97.22,
+     99.91
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -225,13 +218,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 133,
+    "fingerprint": 199,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 66.5,
+    "fingerprint_percent": 99.5,
     "fingerprint_interval": [
-     59.7,
-     72.68
+     97.22,
+     99.91
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -241,13 +234,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 133,
+    "fingerprint": 200,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 66.5,
+    "fingerprint_percent": 100.0,
     "fingerprint_interval": [
-     59.7,
-     72.68
+     98.12,
+     100
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -257,13 +250,13 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 138,
+    "fingerprint": 200,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 69.0,
+    "fingerprint_percent": 100.0,
     "fingerprint_interval": [
-     62.28,
-     75.0
+     98.12,
+     100
     ],
     "wrong_match": 0,
     "label_lost_because": {}
@@ -273,13 +266,13 @@
     "files": 200,
     "label": 193,
     "metadata": 0,
-    "fingerprint": 130,
+    "fingerprint": 200,
     "label_percent": 96.5,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 65.0,
+    "fingerprint_percent": 100.0,
     "fingerprint_interval": [
-     58.16,
-     71.27
+     98.12,
+     100
     ],
     "wrong_match": 0,
     "label_lost_because": {
@@ -291,22 +284,22 @@
     "files": 200,
     "label": 200,
     "metadata": 0,
-    "fingerprint": 133,
+    "fingerprint": 200,
     "label_percent": 100.0,
     "metadata_percent": 0.0,
-    "fingerprint_percent": 66.5,
+    "fingerprint_percent": 100.0,
     "fingerprint_interval": [
-     59.7,
-     72.68
+     98.12,
+     100
     ],
     "wrong_match": 0,
     "label_lost_because": {}
    }
   },
   "after_any_export": {
-   "label_percent": 87.97,
+   "label_percent": 87.69,
    "metadata_percent": 0.0,
-   "fingerprint_percent": 63.44,
+   "fingerprint_percent": 99.06,
    "files": 3200
   },
   "label_area_percent": {
@@ -355,14 +348,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    0,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    0,
@@ -558,49 +551,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    2,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    2,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
@@ -614,112 +607,112 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    2,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    3,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    3,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
@@ -733,112 +726,112 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    3,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    4,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    4,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
@@ -852,63 +845,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    4,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    5,
@@ -950,14 +943,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    5,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    5,
@@ -1069,14 +1062,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    6,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    6,
@@ -1167,7 +1160,7 @@
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    7,
@@ -1181,28 +1174,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    7,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    7,
    "crop_80",
-   0,
+   1,
    "missing",
-   0
+   1
   ],
   [
    7,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    7,
@@ -1216,7 +1209,7 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    7,
@@ -1230,14 +1223,14 @@
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    7,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    7,
@@ -1265,7 +1258,7 @@
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    8,
@@ -1300,21 +1293,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    8,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    8,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    8,
@@ -1433,14 +1426,14 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    9,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    9,
@@ -1552,14 +1545,14 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    10,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    10,
@@ -1909,7 +1902,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    13,
@@ -1921,19 +1914,19 @@
   [
    13,
    "screenshot",
-   1,
-   "missing",
-   1
-  ],
-  [
-   13,
-   "jpeg_90",
    1,
    "missing",
    1
   ],
   [
    13,
+   "jpeg_90",
+   1,
+   "missing",
+   1
+  ],
+  [
+   13,
    "jpeg_70",
    1,
    "missing",
@@ -2259,31 +2252,31 @@
    "crop_edges",
    1,
    "missing",
-   0
-  ],
-  [
-   16,
-   "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   16,
-   "crop_70_corner",
-   0,
-   "missing",
    1
   ],
   [
    16,
-   "screenshot",
+   "crop_80",
    1,
    "missing",
    1
   ],
   [
    16,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   16,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   16,
    "jpeg_90",
    1,
    "missing",
@@ -2378,31 +2371,31 @@
    "crop_edges",
    1,
    "missing",
-   0
-  ],
-  [
-   17,
-   "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   17,
-   "crop_70_corner",
-   0,
-   "missing",
    1
   ],
   [
    17,
-   "screenshot",
+   "crop_80",
    1,
    "missing",
    1
   ],
   [
    17,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   17,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   17,
    "jpeg_90",
    1,
    "missing",
@@ -2490,45 +2483,45 @@
    "placement_cover",
    1,
    "missing",
-   0
-  ],
-  [
-   18,
-   "crop_edges",
-   1,
-   "missing",
-   0
-  ],
-  [
-   18,
-   "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   18,
-   "crop_70_corner",
-   0,
-   "missing",
    1
   ],
   [
    18,
-   "screenshot",
-   1,
-   "missing",
-   0
-  ],
-  [
-   18,
-   "jpeg_90",
+   "crop_edges",
    1,
    "missing",
    1
   ],
   [
    18,
+   "crop_80",
+   1,
+   "missing",
+   1
+  ],
+  [
+   18,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   18,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   18,
+   "jpeg_90",
+   1,
+   "missing",
+   1
+  ],
+  [
+   18,
    "jpeg_70",
    1,
    "missing",
@@ -2602,31 +2595,31 @@
    "placement_fit",
    1,
    "missing",
-   0
-  ],
-  [
-   19,
-   "placement_cover",
-   1,
-   "missing",
    1
   ],
   [
    19,
-   "crop_edges",
-   1,
-   "missing",
-   0
-  ],
-  [
-   19,
-   "crop_80",
+   "placement_cover",
    1,
    "missing",
    1
   ],
   [
    19,
+   "crop_edges",
+   1,
+   "missing",
+   1
+  ],
+  [
+   19,
+   "crop_80",
+   1,
+   "missing",
+   1
+  ],
+  [
+   19,
    "crop_70_corner",
    0,
    "missing",
@@ -2637,24 +2630,24 @@
    "screenshot",
    1,
    "missing",
-   0
-  ],
-  [
-   19,
-   "jpeg_90",
-   1,
-   "missing",
    1
   ],
   [
    19,
-   "jpeg_70",
+   "jpeg_90",
    1,
    "missing",
    1
   ],
   [
    19,
+   "jpeg_70",
+   1,
+   "missing",
+   1
+  ],
+  [
+   19,
    "jpeg_40",
    1,
    "missing",
@@ -2700,119 +2693,119 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    20,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    20,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    20,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    20,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    21,
@@ -2833,14 +2826,14 @@
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    21,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    21,
@@ -2938,21 +2931,21 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    22,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    22,
@@ -2973,14 +2966,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
@@ -3001,56 +2994,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    22,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    23,
@@ -3176,49 +3169,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    24,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    24,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "placement_cover",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    24,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
@@ -3232,63 +3225,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    24,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    25,
@@ -3337,7 +3330,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    25,
@@ -3414,49 +3407,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    26,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    26,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    26,
@@ -3470,7 +3463,7 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
@@ -3484,63 +3477,63 @@
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    26,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    27,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
@@ -3554,28 +3547,28 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    27,
@@ -3589,28 +3582,28 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
@@ -3624,28 +3617,28 @@
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    27,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    28,
@@ -3792,28 +3785,28 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    29,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
@@ -3827,49 +3820,49 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    29,
@@ -3883,7 +3876,7 @@
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    30,
@@ -3911,7 +3904,7 @@
    "placement_fit",
    0,
    "missing",
-   1
+   0
   ],
   [
    30,
@@ -3932,7 +3925,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    30,
@@ -4009,49 +4002,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    31,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    31,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
@@ -4065,112 +4058,112 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    31,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    32,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    32,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
@@ -4184,63 +4177,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    32,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    33,
@@ -4289,14 +4282,14 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    33,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    33,
@@ -4513,21 +4506,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    35,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    35,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    35,
@@ -4590,7 +4583,7 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    35,
@@ -4758,21 +4751,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    37,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    37,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    37,
@@ -4877,21 +4870,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    38,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    38,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    38,
@@ -4996,7 +4989,7 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    39,
@@ -5010,7 +5003,7 @@
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    39,
@@ -5122,7 +5115,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    40,
@@ -5234,14 +5227,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    41,
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    41,
@@ -5360,7 +5353,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    42,
@@ -5591,31 +5584,31 @@
    "crop_edges",
    1,
    "missing",
-   0
-  ],
-  [
-   44,
-   "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   44,
-   "crop_70_corner",
-   0,
-   "missing",
    1
   ],
   [
    44,
-   "screenshot",
+   "crop_80",
    1,
    "missing",
    1
   ],
   [
    44,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   44,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   44,
    "jpeg_90",
    1,
    "missing",
@@ -5710,31 +5703,31 @@
    "crop_edges",
    1,
    "missing",
-   0
-  ],
-  [
-   45,
-   "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   45,
-   "crop_70_corner",
-   0,
-   "missing",
    1
   ],
   [
    45,
-   "screenshot",
+   "crop_80",
    1,
    "missing",
    1
   ],
   [
    45,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   45,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   45,
    "jpeg_90",
    1,
    "missing",
@@ -5794,21 +5787,21 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    46,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    46,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    46,
@@ -5829,35 +5822,35 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    46,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    46,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    46,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    46,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    46,
@@ -5878,7 +5871,7 @@
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    46,
@@ -5899,7 +5892,7 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    46,
@@ -5913,49 +5906,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    47,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    47,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
@@ -5969,63 +5962,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    47,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
@@ -6053,28 +6046,28 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
@@ -6088,7 +6081,7 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
@@ -6102,14 +6095,14 @@
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
@@ -6123,14 +6116,14 @@
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    48,
@@ -6186,31 +6179,31 @@
    "crop_edges",
    1,
    "missing",
-   0
-  ],
-  [
-   49,
-   "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   49,
-   "crop_70_corner",
-   0,
-   "missing",
    1
   ],
   [
    49,
-   "screenshot",
+   "crop_80",
    1,
    "missing",
    1
   ],
   [
    49,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   49,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   49,
    "jpeg_90",
    1,
    "missing",
@@ -6424,14 +6417,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    51,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    51,
@@ -6543,84 +6536,84 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    52,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    52,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    53,
@@ -6662,14 +6655,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    53,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    53,
@@ -6746,133 +6739,133 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    54,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    54,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    54,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    54,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    55,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
@@ -6886,98 +6879,98 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    55,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    55,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
@@ -7005,28 +6998,28 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    56,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
@@ -7040,63 +7033,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    56,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    57,
@@ -7222,56 +7215,56 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    58,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    58,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
@@ -7285,105 +7278,105 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    58,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    59,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    59,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
@@ -7397,112 +7390,112 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    59,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    60,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    60,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
@@ -7516,84 +7509,84 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    60,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    61,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
@@ -7607,21 +7600,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
@@ -7635,63 +7628,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    61,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    62,
@@ -7726,21 +7719,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    62,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    62,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    62,
@@ -7845,28 +7838,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    63,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    63,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    63,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    63,
@@ -7964,7 +7957,7 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    64,
@@ -7978,7 +7971,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    64,
@@ -8076,28 +8069,28 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    65,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    65,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    65,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    65,
@@ -8160,7 +8153,7 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    65,
@@ -8216,7 +8209,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    66,
@@ -8447,21 +8440,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    68,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    68,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    68,
@@ -8692,7 +8685,7 @@
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    70,
@@ -8930,7 +8923,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    72,
@@ -8942,19 +8935,19 @@
   [
    72,
    "screenshot",
-   1,
-   "missing",
-   1
-  ],
-  [
-   72,
-   "jpeg_90",
    1,
    "missing",
    1
   ],
   [
    72,
+   "jpeg_90",
+   1,
+   "missing",
+   1
+  ],
+  [
+   72,
    "jpeg_70",
    1,
    "missing",
@@ -9049,7 +9042,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    73,
@@ -9061,19 +9054,19 @@
   [
    73,
    "screenshot",
-   1,
-   "missing",
-   1
-  ],
-  [
-   73,
-   "jpeg_90",
    1,
    "missing",
    1
   ],
   [
    73,
+   "jpeg_90",
+   1,
+   "missing",
+   1
+  ],
+  [
+   73,
    "jpeg_70",
    1,
    "missing",
@@ -9126,133 +9119,133 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    74,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "resize_half",
-   0,
-   "missing",
-   0
-  ],
-  [
-   74,
-   "placement_fit",
-   1,
-   "missing",
-   0
-  ],
-  [
-   74,
-   "placement_cover",
-   1,
-   "missing",
-   0
-  ],
-  [
-   74,
-   "crop_edges",
-   1,
-   "missing",
-   0
-  ],
-  [
-   74,
-   "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   74,
-   "crop_70_corner",
    0,
    "missing",
    1
   ],
   [
    74,
+   "placement_fit",
+   1,
+   "missing",
+   1
+  ],
+  [
+   74,
+   "placement_cover",
+   1,
+   "missing",
+   1
+  ],
+  [
+   74,
+   "crop_edges",
+   1,
+   "missing",
+   1
+  ],
+  [
+   74,
+   "crop_80",
+   1,
+   "missing",
+   1
+  ],
+  [
+   74,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   74,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    74,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    75,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
@@ -9266,98 +9259,98 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    75,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    75,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
@@ -9392,21 +9385,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
@@ -9420,7 +9413,7 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
@@ -9434,7 +9427,7 @@
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
@@ -9455,56 +9448,56 @@
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    76,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    77,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    77,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    77,
@@ -9518,84 +9511,84 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    77,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    77,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
@@ -9616,7 +9609,7 @@
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    78,
@@ -9637,14 +9630,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
@@ -9658,7 +9651,7 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
@@ -9672,49 +9665,49 @@
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    78,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    79,
@@ -9875,7 +9868,7 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    80,
@@ -9980,7 +9973,7 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    81,
@@ -10029,98 +10022,98 @@
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    81,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    81,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    81,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    81,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    81,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    81,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    82,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    82,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    82,
@@ -10134,77 +10127,77 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    82,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    83,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
@@ -10218,28 +10211,28 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    83,
@@ -10253,21 +10246,21 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
@@ -10281,49 +10274,49 @@
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    83,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    84,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
@@ -10337,28 +10330,28 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    84,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
@@ -10372,14 +10365,14 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
@@ -10393,14 +10386,14 @@
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
@@ -10421,42 +10414,42 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    84,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    85,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    85,
@@ -10470,14 +10463,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
@@ -10498,56 +10491,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    85,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    86,
@@ -10582,7 +10575,7 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    86,
@@ -10596,7 +10589,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    86,
@@ -10673,49 +10666,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    87,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    87,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
@@ -10729,182 +10722,182 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    87,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    88,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    88,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    88,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    89,
@@ -10939,35 +10932,35 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    89,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    89,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    89,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    89,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    89,
@@ -11016,7 +11009,7 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    89,
@@ -11058,28 +11051,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    90,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    90,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    90,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    90,
@@ -11149,49 +11142,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    91,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "placement_fit",
-   0,
+   1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
@@ -11212,56 +11205,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    91,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    92,
@@ -11429,7 +11422,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    93,
@@ -11541,21 +11534,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    94,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    94,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    94,
@@ -11653,7 +11646,7 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    95,
@@ -11905,14 +11898,14 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    97,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    97,
@@ -12022,9 +12015,9 @@
   [
    98,
    "crop_80",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    98,
@@ -12374,31 +12367,31 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    101,
    "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   101,
-   "crop_70_corner",
-   1,
-   "missing",
-   0
-  ],
-  [
-   101,
-   "screenshot",
    1,
    "missing",
    1
   ],
   [
    101,
+   "crop_70_corner",
+   1,
+   "missing",
+   1
+  ],
+  [
+   101,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   101,
    "jpeg_90",
    1,
    "missing",
@@ -12472,38 +12465,38 @@
    "resize_half",
    0,
    "missing",
-   0
-  ],
-  [
-   102,
-   "placement_fit",
-   1,
-   "missing",
    1
   ],
   [
    102,
-   "placement_cover",
-   1,
-   "missing",
-   0
-  ],
-  [
-   102,
-   "crop_edges",
-   1,
-   "missing",
-   0
-  ],
-  [
-   102,
-   "crop_80",
+   "placement_fit",
    1,
    "missing",
    1
   ],
   [
    102,
+   "placement_cover",
+   1,
+   "missing",
+   1
+  ],
+  [
+   102,
+   "crop_edges",
+   1,
+   "missing",
+   1
+  ],
+  [
+   102,
+   "crop_80",
+   1,
+   "missing",
+   1
+  ],
+  [
+   102,
    "crop_70_corner",
    0,
    "missing",
@@ -12605,24 +12598,24 @@
    "placement_cover",
    1,
    "missing",
-   0
-  ],
-  [
-   103,
-   "crop_edges",
-   1,
-   "missing",
    1
   ],
   [
    103,
-   "crop_80",
+   "crop_edges",
    1,
    "missing",
    1
   ],
   [
    103,
+   "crop_80",
+   1,
+   "missing",
+   1
+  ],
+  [
+   103,
    "crop_70_corner",
    1,
    "missing",
@@ -12850,31 +12843,31 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    105,
    "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   105,
-   "crop_70_corner",
-   1,
-   "missing",
-   0
-  ],
-  [
-   105,
-   "screenshot",
    1,
    "missing",
    1
   ],
   [
    105,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   105,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   105,
    "jpeg_90",
    1,
    "missing",
@@ -12892,42 +12885,42 @@
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    105,
    "webp_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   105,
-   "webp_50",
-   1,
-   "missing",
-   0
-  ],
-  [
-   105,
-   "messenger",
    1,
    "missing",
    1
   ],
   [
    105,
+   "webp_50",
+   1,
+   "missing",
+   1
+  ],
+  [
+   105,
+   "messenger",
+   1,
+   "missing",
+   1
+  ],
+  [
+   105,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    105,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    106,
@@ -12983,7 +12976,7 @@
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    106,
@@ -13172,14 +13165,14 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    108,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
@@ -13207,14 +13200,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
@@ -13235,56 +13228,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    108,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    109,
@@ -13431,28 +13424,28 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
@@ -13466,112 +13459,112 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    110,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    111,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    111,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    111,
@@ -13585,63 +13578,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    111,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    112,
@@ -13788,7 +13781,7 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    113,
@@ -13802,21 +13795,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    113,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    113,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    113,
@@ -13872,7 +13865,7 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    113,
@@ -13886,119 +13879,119 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    114,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    114,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    114,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    114,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    115,
@@ -14040,7 +14033,7 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    115,
@@ -14138,35 +14131,35 @@
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    116,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
@@ -14180,63 +14173,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    116,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    117,
@@ -14271,28 +14264,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    117,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    117,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    117,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    117,
@@ -14381,30 +14374,30 @@
   [
    118,
    "placement_fit",
-   0,
+   1,
    "missing",
-   0
+   1
   ],
   [
    118,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    118,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    118,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    118,
@@ -14418,7 +14411,7 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    118,
@@ -14516,7 +14509,7 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    119,
@@ -14600,56 +14593,56 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    120,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "placement_fit",
-   0,
+   1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    120,
@@ -14663,56 +14656,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    120,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    121,
@@ -14880,14 +14873,14 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    122,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    122,
@@ -15006,7 +14999,7 @@
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    123,
@@ -15118,7 +15111,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    124,
@@ -15230,21 +15223,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    125,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    125,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    125,
@@ -15594,7 +15587,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    128,
@@ -15606,19 +15599,19 @@
   [
    128,
    "screenshot",
-   1,
-   "missing",
-   1
-  ],
-  [
-   128,
-   "jpeg_90",
    1,
    "missing",
    1
   ],
   [
    128,
+   "jpeg_90",
+   1,
+   "missing",
+   1
+  ],
+  [
+   128,
    "jpeg_70",
    1,
    "missing",
@@ -15713,7 +15706,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    129,
@@ -15725,19 +15718,19 @@
   [
    129,
    "screenshot",
-   1,
-   "missing",
-   1
-  ],
-  [
-   129,
-   "jpeg_90",
    1,
    "missing",
    1
   ],
   [
    129,
+   "jpeg_90",
+   1,
+   "missing",
+   1
+  ],
+  [
+   129,
    "jpeg_70",
    1,
    "missing",
@@ -15790,133 +15783,133 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    130,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    130,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    130,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    130,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    131,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
@@ -15930,28 +15923,28 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
@@ -15965,112 +15958,112 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    131,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    132,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    132,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
@@ -16084,63 +16077,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    132,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    133,
@@ -16175,14 +16168,14 @@
    "placement_cover",
    0,
    "missing",
-   0
+   1
   ],
   [
    133,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    133,
@@ -16210,7 +16203,7 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    133,
@@ -16231,14 +16224,14 @@
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    133,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    133,
@@ -16259,35 +16252,35 @@
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    134,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    134,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    134,
@@ -16301,21 +16294,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    134,
@@ -16329,56 +16322,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    134,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    135,
@@ -16420,14 +16413,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    135,
    "crop_80",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    135,
@@ -16651,21 +16644,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    137,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    137,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    137,
@@ -16742,49 +16735,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    138,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "resize_half",
    0,
    "missing",
-   1
+   0
   ],
   [
    138,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    138,
@@ -16798,112 +16791,112 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    138,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    139,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    139,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
@@ -16917,63 +16910,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    139,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    140,
@@ -17001,28 +16994,28 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    140,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    140,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    140,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    140,
@@ -17057,7 +17050,7 @@
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    140,
@@ -17099,14 +17092,14 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    141,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
@@ -17120,14 +17113,14 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    141,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
@@ -17141,7 +17134,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
@@ -17162,42 +17155,42 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    141,
@@ -17211,7 +17204,7 @@
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    142,
@@ -17246,21 +17239,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    142,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    142,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    142,
@@ -17456,49 +17449,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    144,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    144,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
@@ -17512,63 +17505,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    144,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    145,
@@ -17603,21 +17596,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    145,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    145,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    145,
@@ -17722,28 +17715,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    146,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    146,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    146,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    146,
@@ -17855,7 +17848,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    147,
@@ -17960,7 +17953,7 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    148,
@@ -17974,21 +17967,21 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    148,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    148,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    148,
@@ -18086,14 +18079,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    149,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    149,
@@ -18212,7 +18205,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    150,
@@ -18324,14 +18317,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    151,
    "crop_80",
-   0,
+   1,
    "missing",
-   0
+   1
   ],
   [
    151,
@@ -18688,7 +18681,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    154,
@@ -19045,14 +19038,14 @@
    "crop_80",
    0,
    "missing",
-   0
+   1
   ],
   [
    157,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    157,
@@ -19157,7 +19150,7 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    158,
@@ -19241,49 +19234,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    159,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    159,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
@@ -19297,7 +19290,7 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
@@ -19311,49 +19304,49 @@
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    159,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    160,
@@ -19402,7 +19395,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    160,
@@ -19479,14 +19472,14 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    161,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
@@ -19514,14 +19507,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
    "crop_80",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    161,
@@ -19542,70 +19535,70 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    161,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    162,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
@@ -19626,21 +19619,21 @@
    "placement_cover",
    0,
    "missing",
-   0
+   1
   ],
   [
    162,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
@@ -19668,42 +19661,42 @@
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    162,
@@ -20074,14 +20067,14 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    166,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
@@ -20095,98 +20088,98 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    166,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    166,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    167,
@@ -20214,14 +20207,14 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    167,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    167,
@@ -20235,7 +20228,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    167,
@@ -20249,7 +20242,7 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    167,
@@ -20298,7 +20291,7 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    167,
@@ -20340,28 +20333,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    168,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    168,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    168,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    168,
@@ -20431,49 +20424,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    169,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    169,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
@@ -20487,182 +20480,182 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    169,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    170,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    170,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    170,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    171,
@@ -20690,42 +20683,42 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    171,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    171,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    171,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    171,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    171,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    171,
@@ -20774,7 +20767,7 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    171,
@@ -20788,49 +20781,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    172,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    172,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
@@ -20844,63 +20837,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    172,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    173,
@@ -20935,7 +20928,7 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    173,
@@ -20949,7 +20942,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    173,
@@ -21040,7 +21033,7 @@
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
@@ -21054,28 +21047,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
@@ -21089,77 +21082,77 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    174,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    175,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
@@ -21173,21 +21166,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
@@ -21208,56 +21201,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    175,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    176,
@@ -21292,21 +21285,21 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    176,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    176,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    176,
@@ -21425,7 +21418,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    177,
@@ -21544,7 +21537,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    178,
@@ -21649,28 +21642,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    179,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    179,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    179,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    179,
@@ -21775,21 +21768,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    180,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    180,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    180,
@@ -21894,21 +21887,21 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    181,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    181,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    181,
@@ -22251,31 +22244,31 @@
    "crop_edges",
    1,
    "missing",
-   0
-  ],
-  [
-   184,
-   "crop_80",
-   1,
-   "missing",
-   0
-  ],
-  [
-   184,
-   "crop_70_corner",
-   0,
-   "missing",
    1
   ],
   [
    184,
-   "screenshot",
+   "crop_80",
    1,
    "missing",
    1
   ],
   [
    184,
+   "crop_70_corner",
+   0,
+   "missing",
+   1
+  ],
+  [
+   184,
+   "screenshot",
+   1,
+   "missing",
+   1
+  ],
+  [
+   184,
    "jpeg_90",
    1,
    "missing",
@@ -22475,42 +22468,42 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    186,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    186,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    186,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    186,
    "crop_70_corner",
    1,
    "missing",
-   0
+   1
   ],
   [
    186,
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    186,
@@ -22545,7 +22538,7 @@
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    186,
@@ -22559,28 +22552,28 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    186,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    187,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
@@ -22594,28 +22587,28 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
@@ -22629,14 +22622,14 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
@@ -22650,21 +22643,21 @@
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
@@ -22678,7 +22671,7 @@
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    187,
@@ -22692,14 +22685,14 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    188,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
@@ -22713,28 +22706,28 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
@@ -22748,63 +22741,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    188,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    189,
@@ -22839,7 +22832,7 @@
    "placement_cover",
    0,
    "missing",
-   0
+   1
   ],
   [
    189,
@@ -22853,7 +22846,7 @@
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    189,
@@ -22923,21 +22916,21 @@
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    190,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
@@ -22951,7 +22944,7 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    190,
@@ -22965,14 +22958,14 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
@@ -22993,56 +22986,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    190,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    191,
@@ -23168,21 +23161,21 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    192,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    192,
@@ -23203,7 +23196,7 @@
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
@@ -23215,9 +23208,9 @@
   [
    192,
    "crop_70_corner",
-   1,
+   0,
    "missing",
-   0
+   1
   ],
   [
    192,
@@ -23231,56 +23224,56 @@
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    192,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    193,
@@ -23308,28 +23301,28 @@
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    193,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    193,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    193,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    193,
@@ -23371,7 +23364,7 @@
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    193,
@@ -23399,56 +23392,56 @@
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    194,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "resize_half",
    0,
    "missing",
-   0
+   1
   ],
   [
    194,
    "placement_fit",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
@@ -23462,63 +23455,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    194,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    195,
@@ -23672,28 +23665,28 @@
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    196,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    196,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    196,
    "crop_70_corner",
    0,
    "missing",
-   0
+   1
   ],
   [
    196,
@@ -23763,49 +23756,49 @@
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    197,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    197,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
@@ -23819,112 +23812,112 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    197,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "untouched",
    1,
    "valid",
-   0
+   1
   ],
   [
    198,
    "metadata_strip",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "resize_half",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    198,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
@@ -23938,63 +23931,63 @@
    "screenshot",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "jpeg_90",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "jpeg_70",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "webp_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "messenger",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "messenger_low",
    1,
    "missing",
-   0
+   1
   ],
   [
    198,
    "video_frame",
    1,
    "missing",
-   0
+   1
   ],
   [
    199,
@@ -24022,28 +24015,28 @@
    "placement_fit",
    0,
    "missing",
-   0
+   1
   ],
   [
    199,
    "placement_cover",
    1,
    "missing",
-   0
+   1
   ],
   [
    199,
    "crop_edges",
    1,
    "missing",
-   0
+   1
   ],
   [
    199,
    "crop_80",
    1,
    "missing",
-   0
+   1
   ],
   [
    199,
@@ -24078,7 +24071,7 @@
    "jpeg_40",
    1,
    "missing",
-   0
+   1
   ],
   [
    199,
@@ -24092,7 +24085,7 @@
    "webp_50",
    1,
    "missing",
-   0
+   1
   ],
   [
    199,

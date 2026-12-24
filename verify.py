@@ -1,6 +1,6 @@
 """Run every acceptance check in SPEC.md from a clean state.
 
-    python verify.py          all checks (about ten minutes on an idle laptop)
+    python verify.py          all checks (half an hour on a busy laptop)
     python verify.py --fast   unit tests, rules, tampering and network only; used by CI
 
 Prints each check with its measured number. Exits 0 only if everything passes.
@@ -83,10 +83,10 @@ def main():
     failed = finish([start("unit_tests", "-m", "pytest", "-q", "-p", "no:cacheprovider"),
                      start("tamper", "-m", "evals.tamper"), start("network", "-m", "evals.canary")])
     if not fast:
-        failed += finish([start("survival", "-m", "evals.survival")])
-        failed += finish([start("lookalikes", "-m", "evals.lookalikes")])
-        failed += finish([start("survival_video", "-m", "evals.survival", "--video")])
-        failed += finish([start("planted_labels", "-m", "evals.planted")])
+        failed += finish([start("planted_labels", "-m", "evals.planted"), start("survival", "-m", "evals.survival")])
+        # lookalikes needs the 200 records that survival has just made
+        failed += finish([start("survival_video", "-m", "evals.survival", "--video"),
+                          start("lookalikes", "-m", "evals.lookalikes")])
 
     from evals.common import load
 

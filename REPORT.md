@@ -10,37 +10,85 @@
 ## What was measured
 
 <!-- headline -->
+**After an export step, 99.06% of files could still be matched to their signed record.** Valid metadata was left in 0% and a readable label in 87.69%. (3,200 exported files: 200 creatives, 16 steps.)
 <!-- /headline -->
 
 <!-- checks -->
+| Check | Target | Measured |
+|---|---|---|
+| Record found after one step | at least 95% | lowest step 96% (cropped to fill another placement) |
+| Wrong matches, 2,000 other images | at most 1% | 0.25% (5); lookalikes only 0.2% |
+| Unreadable labels caught | at least 95% | 100% of 200 |
+| False alarms on readable labels | at most 5% | 0.5% of 200 |
+| Tampering refused | all | 100 of 100 |
+| Files sent off the computer | none | 0 connections |
 <!-- /checks -->
 
 <!-- intervals -->
+95% intervals: record found after the weakest step 92.31 to 97.96%, unreadable labels caught 98.12 to 100%, false alarms 0.09 to 2.78%, wrong matches 0.11 to 0.58%, tampering refused 96.3 to 100%.
 <!-- /intervals -->
 
 ### Images
 
 <!-- survival -->
+| Step | Label readable | Metadata valid | Record found |
+|---|---:|---:|---:|
+| Sent as a file, unchanged | 100% | 100% | 100% |
+| Metadata stripped, picture unchanged | 100% | 0% | 100% |
+| Resized to half | 54.5% | 0% | 97% |
+| Fitted to another placement, with bars | 56% | 0% | 98.5% |
+| Cropped to fill another placement | 86.5% | 0% | 96% |
+| 5% cut from every edge | 100% | 0% | 99.5% |
+| Centre crop, 80% of each side | 90% | 0% | 99% |
+| Top-left crop, 70% of each side | 19.5% | 0% | 97% |
+| Phone screenshot | 100% | 0% | 99% |
+| JPEG quality 90 | 100% | 0% | 100% |
+| JPEG quality 70 | 100% | 0% | 100% |
+| JPEG quality 40 | 100% | 0% | 99.5% |
+| WebP quality 80 | 100% | 0% | 99.5% |
+| WebP quality 50 | 100% | 0% | 100% |
+| Messenger, standard (1600 px, JPEG 70) | 100% | 0% | 100% |
+| Messenger, data saver (800 px, JPEG 45) | 96.5% | 0% | 100% |
+| Placed in a video, H.264 CRF 28 | 100% | 0% | 100% |
 <!-- /survival -->
 
 ### Short videos (20 clips)
 
 <!-- survival_video -->
+| Step | Label readable | Metadata valid | Record found |
+|---|---:|---:|---:|
+| Sent as a file, unchanged | 100% | 100% | 100% |
+| Metadata stripped, picture copied | 100% | 0% | 100% |
+| H.264 re-encode, CRF 23 | 100% | 0% | 100% |
+| H.264 re-encode, CRF 32 | 100% | 0% | 100% |
+| Resized to half | 0% | 0% | 100% |
+| Centre crop, 80% of each side | 95% | 0% | 100% |
+| Messenger (long side 848 px, CRF 30) | 100% | 0% | 100% |
 <!-- /survival_video -->
 
 ### Why labels failed
 
 <!-- label_lost -->
+| Step | Why the label failed (files) |
+|---|---|
+| Resized to half | too small: 91 |
+| Fitted to another placement, with bars | too small: 86; not found: 1; covered, blurred or on a busy background, too small: 1 |
+| Cropped to fill another placement | too small: 18; outside the frame: 5; cut off, too small: 2; covered, blurred or on a busy background, too small: 1; not found: 1 |
+| Centre crop, 80% of each side | cut off: 20 |
+| Top-left crop, 70% of each side | cut off: 91; outside the frame: 36; cut off, outside the frame: 31; covered, blurred or on a busy background, cut off, low contrast: 3 |
+| Messenger, data saver (800 px, JPEG 45) | too small: 7 |
 <!-- /label_lost -->
 
 A lost label here is mostly the checker working as intended: when a large square is squeezed into a 300 x 250 slot, its label is too small. The remedy is `adlabel fix`, which draws a new one for the new size.
 
 <!-- area -->
+The label covers 6.48% of the creative in the median case and 52.56% in the worst one, a small banner.
 <!-- /area -->
 
 ### Tampering
 
 <!-- c2pa_alone -->
+C2PA validation on its own still answered "trusted" for 9 of 10 random byte changes inside the manifest area.
 <!-- /c2pa_alone -->
 Those bytes are padding that C2PA leaves out of its signature by design, so no claim was altered and this is not a flaw in C2PA. The signed receipt refused all of them.
 
@@ -58,7 +106,7 @@ Those bytes are padding that C2PA leaves out of its signature by design, so no c
 
 ## Left out, or not verified
 
-- **No real platform uploads.** The messenger and screenshot steps are imitations.
+- **No real platform uploads.** The export steps are imitations. Each writes a new file without copying metadata, so the 0% for metadata is a result of that choice, not a finding about any platform.
 - **No real photographs.** The working rules ask for synthetic data.
 - **No independent reader.** Legibility was not compared with people or with an OCR engine. The planted defects are the only ground truth.
 - **No model evaluation.** SPEC.md asks for none, and no paid service was used.
