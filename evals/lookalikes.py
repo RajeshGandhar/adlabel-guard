@@ -16,18 +16,20 @@ COUNT = 2000
 def one(index):
     image, kind = creatives.other(index)
     hit = store_for("images").index().match(label.draw(image, label.plan(image)))
-    return kind, hit["score"] if hit else None
+    return kind, hit["score"] if hit else None, list(image.shape[1::-1])
 
 
 def main():
     records = len(store_for("images").index().items)
     rows, summary = pool_map(one, range(COUNT), 20), {}
     for kind in ("lookalike", "unrelated", "all"):
-        mine = [score for k, score in rows if kind in (k, "all")]
+        mine = [score for k, score, _ in rows if kind in (k, "all")]
         wrong = sum(score is not None for score in mine)
         summary[kind] = {"images": len(mine), "wrong_matches": wrong, "percent": rate(wrong, len(mine)),
                          "interval": wilson(wrong, len(mine))}
-    save("lookalikes", {"records": records, **summary})
+    wrong = [{"image": i, "kind": kind, "size": size, "score": score}
+             for i, (kind, score, size) in enumerate(rows) if score is not None]
+    save("lookalikes", {"records": records, **summary, "wrong_matches": wrong})
     print(records, summary)
 
 

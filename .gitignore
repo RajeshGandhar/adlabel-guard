@@ -5,3 +5,4 @@ __pycache__/
 work/
 .adlabel/
 demo/*.labelled.*
+*.egg-info/

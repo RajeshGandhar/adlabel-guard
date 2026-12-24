@@ -68,8 +68,8 @@ def blocks():
         for step in s["steps"].values() if step["label_lost_because"])
     return {
         "headline": f"**After an export step, {after['fingerprint_percent']:g}% of files could still be matched to their "
-                    f"signed record.** Valid metadata was left in {after['metadata_percent']:g}% and a readable label "
-                    f"in {after['label_percent']:g}%. "
+                    f"signed record.** Valid metadata was left in {after['metadata_percent']:g}% and a readable "
+                    f"label in {after['label_percent']:g}%. "
                     f"({after['files']:,} exported files: {s['creatives']} creatives, {len(s['steps']) - 1} steps.)",
         "checks": "\n".join([
             "| Check | Target | Measured |", "|---|---|---|",

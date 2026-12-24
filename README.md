@@ -110,7 +110,7 @@ This can take half an hour on a busy laptop. `python verify.py --fast` skips the
 The label covers 6.48% of the creative in the median case and 52.56% in the worst one, a small banner.
 <!-- /area -->
 - **Records live on one machine.** Other C2PA tools will show the signer as unknown, and the signing time comes from the computer's clock.
-- **Wrong matches were measured against 200 records.** A much larger library needs a new measurement.
+- **A fingerprint match is a lead, not proof.** Two ads with the same headline and layout can be confused. Wrong matches were measured against 200 records, and a much larger library needs a new measurement.
 - Audio is not checked. In videos, five sampled frames are checked, not every frame.
 - The ASCI guidelines start three months after publication. They are signed 17 September 2026 and do not state the publication date.
 

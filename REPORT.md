@@ -101,7 +101,7 @@ Those bytes are padding that C2PA leaves out of its signature by design, so no c
 
 ## Known weak spots
 
-- **Thin banners with the same headline can be confused.** On a 728 x 90 banner, the headline is most of what there is to compare. The wrong matches seen in development were all of this kind, so treat a fingerprint match on a small banner as a lead, not as proof.
+- **Two ads with the same headline in the same layout can be confused.** It happens when the product is small or hidden, so the text is most of what there is to compare. Thin banners are the usual case, but square ads were affected too. Each wrong match is listed in [results/lookalikes.json](results/lookalikes.json). Treat a fingerprint match as a lead, not as proof.
 - **A crop that keeps less than 30% of the original is not matched.** This is deliberate. Turning a tall 300 x 600 banner into a wide video frame keeps less than that.
 
 ## Left out, or not verified
