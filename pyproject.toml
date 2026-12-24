@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adlabel-guard"
+version = "0.1.0"
+description = "Check that an AI ad is honestly labelled, and stays labelled"
+requires-python = ">=3.12"
+license = "MIT"
+readme = "README.md"
+dependencies = [
+  "av==19.1.0",
+  "c2pa-python==0.39.2",
+  "cryptography==51.0.1",
+  "numpy==2.5.5",
+  "opencv-python-headless==5.1.0.95",
+  "pillow==13.0.0",
+  "uharfbuzz==0.57.0",
+]
+
+[project.optional-dependencies]
+dev = ["matplotlib==3.11.2", "psutil", "pytest==9.2.0", "ruff"]
+
+[project.scripts]
+adlabel = "adlabel.cli:main"
+
+[tool.setuptools]
+packages = ["adlabel"]
+
+[tool.setuptools.package-data]
+adlabel = ["data/*", "data/fonts/*", "data/sources/*"]
+
+[tool.ruff]
+line-length = 120
+lint.select = ["E", "F", "W", "I", "B"]
+lint.ignore = ["B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"adlabel/label.py" = ["E501"]   # layout expressions read better on one line
+"adlabel/report.py" = ["E501"]  # HTML
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

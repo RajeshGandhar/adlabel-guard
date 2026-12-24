@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AdLabel Guard</title>
+<style nonce="{{nonce}}">
+@font-face{font-family:Mukta;src:url(/font.ttf);font-weight:600}
+:root{--ink:#17201b;--soft:#55615a;--line:#ccd3ce;--paper:#fff;--wall:#eceeea;--pass:#1b6a3e;--fail:#a92b1f;--person:#7b4a00;--focus:#1f5fbf}
+@media(prefers-color-scheme:dark){:root{--ink:#e9eeea;--soft:#a3aea7;--line:#3b443f;--paper:#1b211e;--wall:#121614;--pass:#76cf9c;--fail:#ff9b8d;--person:#f0bd6b;--focus:#8db8ff}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--wall);color:var(--ink);font:15px/1.5 system-ui,"Nirmala UI","Noto Sans Devanagari",sans-serif}
+header{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;padding:18px clamp(16px,4vw,44px);border-bottom:1px solid var(--line)}
+h1{font:600 21px/1.2 Mukta,system-ui,sans-serif;margin:0}header p{margin:0;color:var(--soft)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);padding:clamp(16px,3vw,36px) clamp(16px,4vw,44px);max-width:1360px;margin:auto}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+#drop{display:grid;place-content:center;text-align:center;min-height:320px;border:2px dashed var(--soft);background:var(--paper);padding:24px;cursor:pointer}
+#drop.over{border-color:var(--focus);border-style:solid}#drop b{font:600 19px Mukta,system-ui,sans-serif}#drop span{color:var(--soft)}
+#file{position:absolute;opacity:0;width:1px;height:1px}#file:focus-visible+#drop{outline:3px solid var(--focus);outline-offset:3px}
+#stage{position:relative;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;padding:12px}
+#stage img,#stage video{display:block;max-width:100%;max-height:66vh}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+button,.button{font:600 15px system-ui,sans-serif;min-height:44px;padding:0 18px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+button.main{background:var(--ink);color:var(--paper)}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+h2{font:600 26px/1.25 Mukta,system-ui,sans-serif;margin:0 0 12px;text-wrap:balance}
+h3{font:600 16px Mukta,system-ui,sans-serif;margin:26px 0 6px}
+dl{margin:0;display:grid;grid-template-columns:96px minmax(0,1fr);border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}dt{color:var(--soft)}
+.pass{color:var(--pass)}.fail{color:var(--fail)}.person{color:var(--person)}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:10px 0;display:flex;gap:12px;justify-content:space-between}
+summary b{font-weight:600;white-space:nowrap}summary span{min-width:0}details p{margin:0 0 10px;max-width:68ch}details q{color:var(--soft)}
+a{color:inherit}form{display:grid;gap:12px;margin-top:8px}label{display:grid;gap:4px}
+input[type=text],select{font:inherit;min-height:44px;padding:8px 10px;border:1px solid var(--soft);background:var(--paper);color:var(--ink);width:100%}
+fieldset{border:1px solid var(--line);margin:0;padding:8px 14px}fieldset label{display:flex;gap:10px;align-items:start;padding:5px 0}
+#status{min-height:24px;margin:12px 0 0}small{color:var(--soft)}
+footer{padding:0 clamp(16px,4vw,44px) 32px;color:var(--soft);max-width:1360px;margin:auto}
+</style>
+<header><h1>AdLabel Guard</h1><p>Check an ad's AI label before it goes live. Files stay on this computer.</p></header>
+<main>
+<section aria-label="Creative">
+  <input type="file" id="file" accept="image/png,image/jpeg,image/webp,video/mp4">
+  <label id="drop" for="file"><b>Drop an ad here, or choose a file</b><span>PNG, JPEG, WebP, or an MP4 up to 3 minutes</span></label>
+  <div id="stage" hidden></div>
+  <div class="row"><button id="again" hidden>Check another file</button></div>
+  <p id="status" role="status"></p>
+</section>
+<section id="result" aria-live="polite">
+  <div id="intro"><h2>What gets checked</h2>
+  <dl><dt>Label</dt><dd>Can the English and Hindi wording be read: size, contrast, nothing covering it, nothing cut off?</dd>
+  <dt>Metadata</dt><dd>Is the C2PA record in the file intact and issued by this computer?</dd>
+  <dt>Record</dt><dd>If the metadata is gone, does the picture still match a signed record?</dd></dl></div>
+  <div id="answer" hidden><h2 id="verdict"></h2><dl id="facts"></dl>
+    <div class="row"><button class="main" id="fix" hidden>Fix this file</button><a class="button" id="save" hidden>Download ready file</a><button id="record" hidden>Download one-page record</button></div>
+    <form id="form" hidden><h3>How was this made?</h3>
+      <label>Title<input type="text" name="title" required maxlength="300"></label>
+      <label>What was made or changed with AI<input type="text" name="ai_parts" required placeholder="background, model, voice"></label>
+      <label>AI tool used<input type="text" name="tool" required maxlength="300"></label>
+      <label>Approved by<input type="text" name="approved_by" required maxlength="300"><small>Kept in the record on this computer, not written into the ad.</small></label>
+      <label>Label wording<select name="kind"><option value="created">Created using AI</option><option value="enhanced">Enhanced using AI</option></select></label>
+      <fieldset><legend>Does the ad use any of these?</legend>
+        <label><input type="checkbox" name="uses" value="synthetic_person"> A synthetic influencer or ambassador</label>
+        <label><input type="checkbox" name="uses" value="replicated_person"> A real person's face or voice, replicated</label>
+        <label><input type="checkbox" name="uses" value="fabricated_event"> A made-up event or setting that affects how the product is understood</label>
+        <label><input type="checkbox" name="uses" value="product_not_built"> A product that does not exist yet</label>
+        <label><input type="checkbox" name="uses" value="product_sound"> Synthetic sound for a product feature</label>
+      </fieldset>
+      <label>Consent, if a real person appears<input type="text" name="consent" maxlength="300"></label>
+      <div class="row"><button class="main">Add label and sign</button></div>
+    </form>
+    <h3>Requirements</h3><div id="rules"></div></div>
+</section>
+</main>
+<footer>An engineering check, not legal advice. It does not say that an ad complies with the law.</footer>
+<script nonce="{{nonce}}">
+const $=id=>document.getElementById(id),token="{{token}}";let file,shown,saved;
+const words={pass:"Pass",fail:"Fix",person:"You decide"};
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+async function send(path,body,headers={}){
+  const r=await fetch(path,{method:"POST",body,headers:{"X-Token":token,...headers}});
+  if(!r.ok)throw new Error((await r.json().catch(()=>({}))).error||"The check failed. Try again.");return r}
+function show(blob){if(shown)URL.revokeObjectURL(shown);shown=URL.createObjectURL(blob);
+  const m=el(blob.type.startsWith("video")?"video":"img");m.src=shown;if(m.tagName=="VIDEO")m.controls=true;else m.alt="The ad being checked";
+  $("stage").replaceChildren(m);$("stage").hidden=false;$("drop").hidden=true;$("again").hidden=false}
+function busy(text){$("status").textContent=text;for(const b of document.querySelectorAll("button"))b.disabled=!!text}
+function render(r){
+  $("intro").hidden=true;$("answer").hidden=false;$("verdict").textContent=r.verdict_text;$("verdict").className=r.verdict;
+  const facts=[["Label",r.label.summary,r.label.readable],["Metadata",r.metadata.summary,r.metadata.status=="valid"],["Record",r.match.summary,r.match.found]];
+  if(r.record)facts.push(["Made with",r.record.tool+": "+r.record.ai_parts.join(", ")]);
+  $("facts").replaceChildren(...facts.flatMap(([k,v,ok])=>[el("dt",k),el("dd",v,ok===undefined?"":ok?"pass":"fail")]));
+  $("rules").replaceChildren(...r.rules.filter(x=>x.status!="n/a").map(x=>{const d=el("details"),s=el("summary");
+    s.append(el("span",x.requirement+(x.source_status=="draft"?" (draft rule)":"")),el("b",words[x.status],x.status));
+    const q=el("p"),a=el("a",x.clause+", "+x.date);a.href=x.url;a.target="_blank";a.rel="noreferrer";
+    if(x.quote_kind=="verbatim")q.append(el("q",x.quote));else q.append("In short: "+x.quote);
+    const src=el("p");src.append(a,". Binds: "+x.binds+". In force: "+x.in_force+".");d.append(s,el("p",x.detail),el("p",x.why),q,src);return d}));
+  const need=r.verdict=="fix";$("fix").hidden=!(need&&r.record);$("form").hidden=!(need&&!r.record);$("record").hidden=!r.record||need}
+async function check(blob){busy("Checking on this computer…");try{const r=await(await send("/check",blob)).json();render(r);busy("")}catch(e){busy("");$("status").textContent=e.message}}
+function open_(f){if(!f)return;file=f;$("save").hidden=true;$("answer").hidden=true;show(f);check(f)}
+async function repair(details){busy("Adding the label and signing…");
+  try{const r=await send("/fix",file,details?{"X-Details":encodeURIComponent(JSON.stringify(details))}:{}),b=await r.blob();
+    const base=file.name.replace(/(\.labelled)?\.\w+$/,""),ext={"image/png":"png","image/jpeg":"jpg","image/webp":"webp","video/mp4":"mp4"}[b.type];
+    file=new File([b],base+".labelled."+ext,{type:b.type});show(file);if(saved)URL.revokeObjectURL(saved);saved=URL.createObjectURL(file);
+    $("save").href=saved;$("save").download=file.name;await check(file);$("save").hidden=false}
+  catch(e){busy("");$("status").textContent=e.message}}
+$("file").onchange=e=>{open_(e.target.files[0]);e.target.value=""};
+for(const t of["dragover","dragleave","drop"])document.addEventListener(t,e=>{e.preventDefault();$("drop").classList.toggle("over",t=="dragover");if(t=="drop")open_(e.dataTransfer.files[0])});
+$("again").onclick=()=>{$("stage").hidden=true;$("drop").hidden=false;$("again").hidden=true;$("answer").hidden=true;$("intro").hidden=false;$("status").textContent="";$("file").focus()};
+$("fix").onclick=()=>repair();
+$("form").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),d=Object.fromEntries(f);d.uses=f.getAll("uses");d.ai_parts=d.ai_parts.split(",");repair(d)};
+$("record").onclick=async()=>{busy("Making the record…");try{const b=await(await send("/report",file)).blob(),u=URL.createObjectURL(b),a=el("a");a.href=u;a.download=file.name.replace(/\.\w+$/,"")+".record.html";a.click();URL.revokeObjectURL(u);busy("")}catch(e){busy("");$("status").textContent=e.message}};
+</script>
+</html>
