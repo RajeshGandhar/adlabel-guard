@@ -1,0 +1,201 @@
+# Each rule: what an official text asks, who it binds, and either a check or "a person must decide".
+# quote_kind = "verbatim" (Gazette text) or "paraphrase" (ASCI text is copyrighted; read the clause at the link).
+# Dates are ISO. "retrieved" is when the source was opened.
+schema = 1
+updated = 2026-12-24
+notice = "This file is an engineering reading of the rules, not legal advice."
+
+[sources.it_rules_2026]
+title = "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Amendment Rules, 2026, G.S.R. 120(E)"
+url = "https://egazette.gov.in/WriteReadData/2026/269993.pdf"
+date = 2026-02-10
+in_force = "2026-02-20"
+status = "in force"
+retrieved = 2026-12-24
+binds = "Intermediaries (platforms and tools), not the advertiser or agency directly"
+
+[sources.it_draft_april_2026]
+title = "MeitY notice on further draft amendments to rule 3(3)(a)(ii)"
+url = "https://www.meity.gov.in/static/uploads/2026/04/ec197f1206279efb4964965f0dede6c1.pdf"
+date = 2026-04-21
+in_force = "not in force: no final notification was found on 2026-12-24"
+status = "draft"
+retrieved = 2026-12-24
+binds = "Would bind intermediaries if notified"
+
+[sources.asci_sgc_2026]
+title = "ASCI Guidelines for Responsible Labelling of Synthetically Generated Content in Advertising"
+url = "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf"
+date = 2026-09-17
+in_force = "three months after publication; the document does not state its publication date, so between 2026-12-17 and 2026-12-29"
+status = "starting"
+retrieved = 2026-12-24
+binds = "Advertisers and their agencies, through ASCI self-regulation"
+
+[sources.asci_disclaimers_2023]
+title = "ASCI guidelines for disclaimers"
+url = "https://www.ascionline.in/the-asci-code-guidelines/"
+date = 2023-07-13
+in_force = "in force"
+status = "in force"
+retrieved = 2026-12-24
+binds = "Advertisers. The 2026 AI guidelines apply these 'where applicable'; they were written for product claims on video, TV and print"
+
+[[rule]]
+id = "IT-LABEL"
+source = "it_rules_2026"
+clause = "Rule 3(3)(a)(ii)"
+requirement = "Synthetic content carries a prominent, easily noticed label"
+quote_kind = "verbatim"
+quote = "prominently labelled in a manner that ensures prominent visibility in the visual display that is easily noticeable and adequately perceivable"
+check = "label_readable"
+why = "The rule gives no size. The tool measures size, contrast and obstruction against the thresholds listed in this file; it cannot settle what a regulator would call prominent."
+
+[[rule]]
+id = "IT-METADATA"
+source = "it_rules_2026"
+clause = "Rule 3(3)(a)(ii)"
+requirement = "Synthetic content carries permanent metadata with a unique identifier"
+quote_kind = "verbatim"
+quote = "embedded with a permanent metadata or other appropriate technical provenance mechanisms, to the extent technically feasible, including a unique identifier"
+check = "metadata_valid"
+why = "Checked as a valid C2PA manifest that points to a signed local record. The rule does not name C2PA."
+
+[[rule]]
+id = "IT-NO-REMOVAL"
+source = "it_rules_2026"
+clause = "Rule 3(3)(b)"
+requirement = "The label and metadata are not altered, hidden or removed"
+quote_kind = "verbatim"
+quote = "the intermediary shall not enable the modification, suppression or removal of the label, permanent metadata, including the unique identifier"
+check = "unaltered"
+why = "Checked by comparing the file with the one that was issued."
+
+[[rule]]
+id = "IT-AUDIO"
+source = "it_rules_2026"
+clause = "Rule 3(3)(a)(ii)"
+requirement = "Audio content opens with a spoken disclosure"
+quote_kind = "verbatim"
+quote = "in the case of audio content, through a prominently prefixed audio disclosure"
+check = "person"
+applies = "has_audio"
+why = "The tool does not listen to audio. A person must play the opening seconds."
+
+[[rule]]
+id = "IT-DEFINITION"
+source = "it_rules_2026"
+clause = "Rule 2(1)(wa)"
+requirement = "Decide whether the creative is synthetically generated information at all"
+quote_kind = "verbatim"
+quote = "is likely to be perceived as indistinguishable from a natural person or real-world event"
+check = "person"
+why = "Whether a viewer would take the scene as real is a judgement about people, not pixels. Routine colour correction and similar edits are excluded by the proviso."
+
+[[rule]]
+id = "IT-UNLAWFUL"
+source = "it_rules_2026"
+clause = "Rule 3(3)(a)(i)"
+requirement = "The content is not of a kind that is barred even with a label"
+quote_kind = "verbatim"
+quote = "falsely depicts or portrays a natural person or real-world event by misrepresenting, in a manner that is likely to deceive"
+check = "person"
+why = "Falsity and deception depend on facts outside the file."
+
+[[rule]]
+id = "IT-DECLARE"
+source = "it_rules_2026"
+clause = "Rule 4(1A)(a)"
+requirement = "Large social platforms must ask the uploader for a declaration"
+quote_kind = "verbatim"
+quote = "require users to declare whether such information is synthetically generated information"
+check = "person"
+why = "The declaration is made on the platform at upload. The one-page record gives the uploader the answer to enter."
+
+[[rule]]
+id = "DRAFT-CONTINUOUS"
+source = "it_draft_april_2026"
+clause = "Proposed change to rule 3(3)(a)(ii)"
+requirement = "The label stays on screen for the whole video"
+quote_kind = "verbatim"
+quote = "continuous and clearly visible display of such label throughout the duration of the content"
+check = "label_continuous"
+applies = "is_video"
+why = "A draft, reported for information. The tool checks sampled frames, not every frame."
+
+[[rule]]
+id = "ASCI-PROHIBITED"
+source = "asci_sgc_2026"
+clause = "Clause 1"
+requirement = "Some uses are not allowed even when labelled"
+quote_kind = "paraphrase"
+quote = "Invented endorsements, exaggerated results, places that do not exist shown as real, and use of a likeness or protected work without permission breach the Code whether or not there is an AI label."
+check = "person"
+why = "The tool cannot know whether a testimonial, result, place or consent is real."
+
+[[rule]]
+id = "ASCI-MATERIAL"
+source = "asci_sgc_2026"
+clause = "Clause 2 and Clause 3"
+requirement = "Decide whether this use needs a label"
+quote_kind = "paraphrase"
+quote = "A label is mandatory where synthetic content materially influences the consumer's decision and leaving it out would mislead. Minor edits, decorative backgrounds, obvious fantasy, ad copy and accessibility aids need none."
+check = "label_needed"
+why = "A synthetic influencer, a replicated person or a product that does not exist yet are listed examples, so declaring one makes the label required. Anything else turns on materiality, which a person must decide."
+
+[[rule]]
+id = "ASCI-WORDING"
+source = "asci_sgc_2026"
+clause = "Clause 4"
+requirement = "The wording tells the consumer accurately what was done"
+quote_kind = "verbatim"
+quote = "Brands may use alternative labels that accurately inform the consumer."
+check = "wording"
+why = "The tool confirms that the label matches what the maker declared. It cannot confirm that the declaration is true."
+
+[[rule]]
+id = "ASCI-SPONSORED"
+source = "asci_sgc_2026"
+clause = "Clause 2(F)"
+requirement = "A paid product suggestion made by AI names the sponsor"
+quote_kind = "paraphrase"
+quote = "When an AI tool recommends a product because a brand paid for it, the recommendation has to say it is sponsored and by which brand."
+check = "person"
+applies = "ai_recommendation"
+why = "The disclosure sits in the chat or search answer, which is not in this file."
+
+[[rule]]
+id = "ASCI-SIZE"
+source = "asci_disclaimers_2023"
+clause = "Font size, HD 1080-line raster"
+requirement = "Lowercase letters are at least 26 pixels tall on a 1080-line frame"
+quote_kind = "paraphrase"
+quote = "On a 1080-line frame the height of lowercase text is not to be less than 26 pixels."
+check = "label_size"
+why = "Written for video. The tool applies the same proportion to the short side of any creative, which is its own reading, plus a 9 pixel floor for small banners."
+
+[[rule]]
+id = "ASCI-CONTRAST"
+source = "asci_disclaimers_2023"
+clause = "Contrast"
+requirement = "The text contrasts with its background"
+quote_kind = "paraphrase"
+quote = "The disclaimer colour has to contrast with the background, with an opaque block behind it if needed."
+check = "label_contrast"
+why = "ASCI gives no number. The tool uses 4.5 to 1 from W3C WCAG 2.2, success criterion 1.4.3."
+
+[[rule]]
+id = "ASCI-HOLD"
+source = "asci_disclaimers_2023"
+clause = "Hold duration"
+requirement = "Each line stays on screen for at least 4 seconds"
+quote_kind = "paraphrase"
+quote = "A disclaimer stays up for at least four seconds for every line."
+check = "label_hold"
+applies = "is_video"
+why = "A video shorter than this passes only if the label is there throughout, and a person must decide whether that is enough."
+
+[thresholds]
+min_x_height_ratio = 0.02407    # 26 / 1080, ASCI disclaimer guidelines
+min_x_height_px = 9.0           # project choice for small banners, see DECISIONS.md
+min_contrast = 4.5              # https://www.w3.org/TR/WCAG22/#contrast-minimum
