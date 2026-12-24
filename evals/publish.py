@@ -67,8 +67,8 @@ def blocks():
         f"{why}: {count}" for why, count in sorted(step["label_lost_because"].items(), key=lambda x: -x[1])) + " |"
         for step in s["steps"].values() if step["label_lost_because"])
     return {
-        "headline": f"**After an export step, {after['fingerprint_percent']:g}% of files could still be matched to their "
-                    f"signed record.** Valid metadata was left in {after['metadata_percent']:g}% and a readable "
+        "headline": f"**After an export step, {after['fingerprint_percent']:g}% of files could still be matched to "
+                    f"their signed record.** Valid metadata was left in {after['metadata_percent']:g}% and a readable "
                     f"label in {after['label_percent']:g}%. "
                     f"({after['files']:,} exported files: {s['creatives']} creatives, {len(s['steps']) - 1} steps.)",
         "checks": "\n".join([
