@@ -57,5 +57,5 @@ Shared record store, asli signing certificate, trusted timestamp, OCR taaki dusr
 ## Demo mein live badalne wali teen cheezein
 
 1. **Contrast limit.** `adlabel/data/rules-india.toml` mein `min_contrast` ko 4.5 se 20 karo, phir `adlabel check` chalao. Label turant fail hoga.
-2. **Label ki wording.** `adlabel/label.py` ke `WORDING` mein nayi line daalo, jaise "Made with AI". Sign karo aur check karo.
-3. **Naya stress step.** `adlabel/stress.py` ke `IMAGE_STEPS` mein ek line daalo, jaise 50% crop: `_picture(lambda im: _crop(im, .25, .25, .5, .5))`. Phir `adlabel stress demo/ad.labelled.png` chalao.
+2. **Label ki wording.** `adlabel/label.py` ke `WORDING` mein "Created using AI" ko "Made with AI" karo. Phir `adlabel sign` aur `adlabel check` dobara chalao.
+3. **Naya stress step.** `adlabel/stress.py` ke `IMAGE_STEPS` mein ek line daalo: `"crop_50": ("Centre crop, 50%", _picture(lambda im: _crop(im, .25, .25, .5, .5))),`. Phir `adlabel stress demo/ad.labelled.png` chalao. Record LOST aayega, kyunki 50% crop mein original ka sirf ek chauthai bachta hai aur hamari limit 30% hai.
