@@ -51,3 +51,5 @@ Each entry: what was chosen, and why it would hold up in a design review.
 24. **Git identity.** The machine had none, so commits use a neutral local identity instead of putting a personal email address into the history.
 
 25. **The shortlist stays at 6 after the Linux run.** A reviewing session repeated the full run on Linux. One file was not found there, because its own record came seventh in the votes and only the first six are checked. A longer shortlist would find it. But that size was set on development data before the published numbers were measured (decision 20), and changing it after seeing a test result would turn the test into tuning data. So the difference is reported and the setting stays. The cost: on Linux the weakest step is at 95.5%, close to the 95% limit.
+
+26. **INTERVIEW.md is not kept in this repository.** CLAUDE.md asks for it. It holds the owner's own notes for explaining the project, and nothing the project needs, so it stays with the owner.
