@@ -10,6 +10,27 @@ India now expects AI-made ads to carry a visible label and embedded metadata, bu
 
 It does not say whether an ad is legal. Where a rule is a judgement call, it says a person must decide, and why.
 
+## In plain words
+
+**What it does.** AdLabel Guard puts an "AI-generated" label on an ad in English and Hindi, signs the file, and keeps a record of how the ad was made. Before the ad goes live, it checks that people can still read the label and that the file can still be matched to its record.
+
+**Who it is for**
+
+- Agencies and in-house teams that make ads with AI tools.
+- Designers who crop, resize and export the same creative for many placements.
+- Brands that must be able to say later which ad was made with AI, with which tool, and who approved it.
+
+**Why it is useful.** A label that looks fine in the design file can be cut off or too small in the version that is published. Finding that before launch is a quick fix. Finding it afterwards is not.
+
+**How it works**
+
+1. **Sign:** the tool draws the label, writes signed metadata into the file and saves a signed record with a fingerprint of the picture.
+2. **Export:** you crop, resize or send the file as usual.
+3. **Check:** the tool reads the label from the pixels, checks the metadata, and looks for the matching record if the metadata is gone.
+4. **Fix:** if something is missing, it labels and signs the file again from that record.
+
+**How to use it.** Run `adlabel web` for a page where you drop in a file, or use the commands below. Everything stays on your own computer.
+
 ## Quick start
 
 Needs Python 3.12 or newer. From this folder:
