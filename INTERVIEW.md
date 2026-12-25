@@ -22,7 +22,7 @@ Sabse interesting baat: metadata kho jaaye tab bhi picture se hi record mil jaat
 4. **C2PA ke upar apni receipt.** C2PA padding bytes ko sign nahi karta. Wahan ek byte badlo to bhi "trusted" aata hai. Yeh C2PA ka bug nahi hai, design hai. Par humara promise "har edit reject" tha, isliye poori file ka signed hash rakha.
 5. **Size ka rule.** IT Rules mein koi number nahi hai. ASCI ke disclaimer rule mein 1080 line par 26 pixel hai. Humne wahi proportion har format par lagaya, aur saaf likha ki yeh humari reading hai, kanoon nahi.
 
-## Dus sawaal jo interviewer poochega
+## Gyarah sawaal jo interviewer poochega
 
 **1. Rule ke hisaab se label lagana kiski duty hai?**
 IT Rules 2026 mein duty intermediary ki hai, yaani platform aur tool ki. ASCI guidelines advertiser par lagti hain. Agency ko dono dekhne padte hain, kyunki upload par platform poochega.
@@ -53,6 +53,9 @@ Yeh har step ka controlled comparison hai, market ka estimate nahi. Asli photos 
 
 **10. Real agency mein daalne se pehle kya karoge?**
 Shared record store, asli signing certificate, trusted timestamp, OCR taaki dusre tools ke label bhi padhe jaayein, aur ek vakil se rules file ka review.
+
+**11. Linux par ek number alag kyun aaya?**
+Review mein poora run Linux par dobara chala. Chhe mein se paanch result files bilkul same nikli. Survival wali file mein ek picture ka farq tha: Windows par 200 mein se 192 mile, Linux par 191. Wajah: tool pehle votes se 6 candidate records chunta hai, aur sirf unhi ko geometry se check karta hai. Us picture ka apna record Linux par 7ve number par aaya, isliye check hi nahi hua. Seedha check karo to match ho jaata hai. Shortlist bada nahi kiya, kyunki settings numbers dekhne se pehle fix hui thi. Result dekh kar setting badalna test ko kharab karta hai. Farq README mein saaf likha hai.
 
 ## Demo mein live badalne wali teen cheezein
 

@@ -92,10 +92,35 @@ def blocks():
                      f"{p['false_alarm_interval'][1]:g}%, wrong matches {look['all']['interval'][0]:g} to "
                      f"{look['all']['interval'][1]:g}%, tampering refused "
                      f"{t['interval'][0]:g} to {t['interval'][1]:g}%.",
+        "second_machine": second_machine(),
         "c2pa_alone": f"C2PA validation on its own still answered \"trusted\" for "
                       f"{t['c2pa_alone_still_trusted'].get('manifest_byte', 0)} of 10 random byte changes inside the "
                       "manifest area.",
     }
+
+
+def second_machine():
+    """One paragraph on the full run that was repeated on another system, from results/second_machine.json."""
+    try:
+        m = load("second_machine")
+    except OSError:
+        return "The full run has not been repeated on a second machine."
+    total = len(m["identical_files"]) + len(m["different_files"])
+    text = (f"A reviewing session repeated the full run on {m['system']} with Python {m['python'].rsplit('.', 1)[0]}. "
+            f"{'Every acceptance threshold was met' if m['thresholds_still_met'] else 'Not every threshold was met'}, "
+            f"and {len(m['identical_files'])} of {total} result files were identical to the ones published here.")
+    if m["different_files"]:
+        h, one = m["here"], m["records_found_on_one_system_only"]
+        text += (f" The survival run differed: the weakest step found {h['weakest_step_found']} of "
+                 f"{h['files_per_step']} records ({h['weakest_step_percent']:g}%), and "
+                 f"{h['record_found_after_any_export_percent']:g}% after any export step.")
+        if len(one) == 1 and one[0]["matches_when_checked_directly"]:
+            text += (f" One file made the difference: its own record was number {one[0]['place_of_own_record']} on "
+                     f"the shortlist, and only the first {one[0]['records_checked']} are checked. Checked directly, "
+                     "it matches. Arithmetic differs a little from one system to the next, and that decides such a "
+                     "close call.")
+        text += " The numbers on this page are from Windows."
+    return text
 
 
 def fill(text, values):

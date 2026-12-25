@@ -1,0 +1,62 @@
+{
+ "system": "Linux",
+ "python": "3.13.18",
+ "commit": "a8f406cd2869920925c244e1b517a20d30ac77b2",
+ "identical_files": [
+  "lookalikes",
+  "network",
+  "planted_labels",
+  "survival_video",
+  "tamper"
+ ],
+ "different_files": {
+  "survival": {
+   "identical": false,
+   "numbers_that_differ": [
+    [
+     "images.after_any_export.fingerprint_percent",
+     99.06,
+     99.03
+    ],
+    [
+     "images.steps.placement_cover.fingerprint",
+     192,
+     191
+    ],
+    [
+     "images.steps.placement_cover.fingerprint_interval[0]",
+     92.31,
+     91.67
+    ],
+    [
+     "images.steps.placement_cover.fingerprint_interval[1]",
+     97.96,
+     97.61
+    ],
+    [
+     "images.steps.placement_cover.fingerprint_percent",
+     96.0,
+     95.5
+    ]
+   ],
+   "rows_that_differ": 1
+  }
+ },
+ "here": {
+  "record_found_after_any_export_percent": 99.03,
+  "weakest_step": "placement_cover",
+  "weakest_step_found": 191,
+  "weakest_step_percent": 95.5,
+  "files_per_step": 200
+ },
+ "thresholds_still_met": true,
+ "records_found_on_one_system_only": [
+  {
+   "creative": 85,
+   "step": "placement_cover",
+   "place_of_own_record": 7,
+   "records_checked": 6,
+   "matches_when_checked_directly": true
+  }
+ ]
+}

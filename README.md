@@ -54,6 +54,10 @@ Each requirement in [the rules file](adlabel/data/rules-india.toml) has its offi
 95% intervals: record found after the weakest step 92.31 to 97.96%, unreadable labels caught 98.12 to 100%, false alarms 0.09 to 2.78%, wrong matches 0.11 to 0.58%, tampering refused 96.3 to 100%.
 <!-- /intervals -->
 
+<!-- second_machine -->
+A reviewing session repeated the full run on Linux with Python 3.13. Every acceptance threshold was met, and 5 of 6 result files were identical to the ones published here. The survival run differed: the weakest step found 191 of 200 records (95.5%), and 99.03% after any export step. One file made the difference: its own record was number 7 on the shortlist, and only the first 6 are checked. Checked directly, it matches. Arithmetic differs a little from one system to the next, and that decides such a close call. The numbers on this page are from Windows.
+<!-- /second_machine -->
+
 <details><summary>Every step</summary>
 
 <!-- survival -->
@@ -120,6 +124,6 @@ The label covers 6.48% of the creative in the median case and 52.56% in the wors
 
 ## How it was built
 
-Built with Claude Code from [SPEC.md](SPEC.md), without a person reviewing the code along the way. It was checked by unit tests, by the acceptance checks in `verify.py`, and by using the web app in a browser. Thresholds were set on separate development data before the published numbers were measured. [DECISIONS.md](DECISIONS.md) gives the reasons and [REPORT.md](REPORT.md) lists what was left out.
+Built with Claude Code from [SPEC.md](SPEC.md), without a person reviewing the code along the way. It was checked by unit tests, by the acceptance checks in `verify.py`, and by using the web app in a browser. Thresholds were set on separate development data before the published numbers were measured. [DECISIONS.md](DECISIONS.md) gives the reasons and [REPORT.md](REPORT.md) lists what was left out. A second Claude Code session reviewed it on 2026-12-25 and repeated the full run on Linux. The one difference it found is described under the main result.
 
 Code is MIT. The bundled Mukta font is under the SIL Open Font License.

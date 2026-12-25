@@ -110,7 +110,10 @@ Those bytes are padding that C2PA leaves out of its signature by design, so no c
 - **No real photographs.** The working rules ask for synthetic data.
 - **No independent reader.** Legibility was not compared with people or with an OCR engine. The planted defects are the only ground truth.
 - **No model evaluation.** SPEC.md asks for none, and no paid service was used.
-- **CI has not run**, because nothing was pushed. The offline Linux job in it is untested.
+- **CI has not run**, because nothing was pushed. A reviewing session ran the command of the offline Linux job by hand on Linux, and the tests passed with only a loopback device. The workflow itself is still untested.
+- **One other machine.** <!-- second_machine -->
+A reviewing session repeated the full run on Linux with Python 3.13. Every acceptance threshold was met, and 5 of 6 result files were identical to the ones published here. The survival run differed: the weakest step found 191 of 200 records (95.5%), and 99.03% after any export step. One file made the difference: its own record was number 7 on the shortlist, and only the first 6 are checked. Checked directly, it matches. Arithmetic differs a little from one system to the next, and that decides such a close call. The numbers on this page are from Windows.
+<!-- /second_machine -->
 - **The October 2026 MeitY advisory** has no official copy that could be found, so it is mentioned in PRIOR-ART.md and is not a rule here.
 - **The April 2026 draft** was read as a search extract of the official notice, not as the full document. It is marked as a draft and never affects the verdict.
 - **Only one label position is offered.** It avoids busy areas but may still cover part of the product.
